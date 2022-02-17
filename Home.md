@@ -10,4 +10,4 @@ A workspace is the simplest way to execute various commands at the same time, fo
 
 ## Developer's wiki
 
-**Do you want to contribute?**, [go to this section!](https://github.com/blyxyas/simple-workspaces/wiki/devs)
+**Do you want to contribute?**, [go to this section!](https://github.com/Blyxyas/simple-workspaces/wiki/Developer's-Wiki)
