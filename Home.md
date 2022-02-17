@@ -6,8 +6,4 @@ A workspace is the simplest way to execute various commands at the same time, fo
 
 ## User Wiki
 
-**You're an user?**, the user wiki is in WIP state.
-
-## Developer's wiki
-
-**Do you want to contribute?**, [go to this section!](https://github.com/Blyxyas/simple-workspaces/wiki/Developer's-Wiki)
+**You're an user?**, [go to this link!](https://github.com/Blyxyas/simple-workspaces/wiki/User's-Wiki)
